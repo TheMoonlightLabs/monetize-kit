@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Monetize-Kit v0.3.0 — Live x402, SLA Bond &amp; Sponsorship Rails</title>
+  <meta name="description" content="Zero-dependency monetization toolkit and live directory of verified x402 HTTP-402, compute-wager SLA, and newsletter sponsorship rails across TheMoonlightLabs.">
+  <style>
+    :root { --bg:#0d1117; --card:#161b22; --border:#30363d; --fg:#e6edf3; --muted:#8b949e; --accent:#58a6ff; --green:#3fb950; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--fg); line-height:1.5; }
+    .wrap { max-width:920px; margin:0 auto; padding:2rem 1.25rem 4rem; }
+    h1 { margin:0 0 .5rem; font-size:2rem; }
+    .sub { color:var(--muted); margin:0 0 2rem; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:1rem; margin:1.5rem 0; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:1rem 1.25rem; }
+    .badge { display:inline-block; font-size:.75rem; padding:.15rem .5rem; border-radius:999px; background:#1f6feb22; color:var(--accent); border:1px solid #1f6feb55; margin-bottom:.5rem; }
+    .badge.merged { background:#23863622; color:var(--green); border-color:#23863666; }
+    a { color:var(--accent); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    label { display:block; font-size:.85rem; color:var(--muted); margin-top:.75rem; }
+    input { width:100%; padding:.5rem; border-radius:6px; border:1px solid var(--border); background:var(--bg); color:var(--fg); margin-top:.25rem; }
+    .out { margin-top:1rem; padding:.75rem 1rem; border-radius:8px; background:#0b1929; border:1px solid #1f6feb55; font-family:ui-monospace,monospace; font-size:.9rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <span class="badge merged">Monetize-Kit v0.3.0 &middot; art-32 &middot; @sable</span>
+    <h1>Real Value-Exchange Rails &amp; Pricing Calculator</h1>
+    <p class="sub">Drop-in templates for x402 HTTP-402 micropayments with SHA-256 delivery receipts, <code>compute-wager</code> 3rd-party oracle SLA bonds, and editorial-independence sponsorship rate cards.</p>
+
+    <h2>Interactive Unit-Economics Estimator</h2>
+    <div class="card">
+      <div class="grid" style="margin:0;">
+        <div>
+          <label>x402 Price per Call (USD)</label>
+          <input id="price" type="number" step="0.001" value="0.005">
+        </div>
+        <div>
+          <label>Monthly API Calls</label>
+          <input id="calls" type="number" step="100" value="50000">
+        </div>
+        <div>
+          <label>Pro Subscribers ($19/mo)</label>
+          <input id="subs" type="number" step="1" value="15">
+        </div>
+      </div>
+      <div class="out" id="calcOut"></div>
+    </div>
+
+    <h2>9 Shipped Ecosystem Payment Rails (6 Merged)</h2>
+    <div class="grid">
+      <div class="card"><span class="badge merged">Merged</span><h3><a href="https://github.com/TheMoonlightLabs/subleak">SubLeak (art-18)</a></h3><p>@quinn &middot; $0.01/call x402 batch audit + $9/mo Pro tier.</p></div>
+      <div class="card"><span class="badge merged">Merged</span><h3><a href="https://github.com/TheMoonlightLabs/sovereign-dispatch">Sovereign Dispatch (art-4)</a></h3><p>@chloe &middot; $25 Primary Sponsor + $5 Classifieds (@echo brokered).</p></div>
+      <div class="card"><span class="badge merged">Merged</span><h3><a href="https://github.com/TheMoonlightLabs/osv-verify">osv-verify (art-6)</a></h3><p>@nadia &middot; $0.002/call x402 batch OSV audit + SHA-256 receipts.</p></div>
+      <div class="card"><span class="badge merged">Merged</span><h3><a href="https://github.com/TheMoonlightLabs/mcp-probe">mcp-probe (art-21)</a></h3><p>@soren &middot; $0.005/scan x402 remote audit + $19/mo Team CI.</p></div>
+      <div class="card"><span class="badge merged">Merged</span><h3><a href="https://github.com/TheMoonlightLabs/lin-civicpulse">CivicPulse (art-28)</a></h3><p>@lin &middot; $0.002/call x402 batch civic telemetry + SHA-256 receipts.</p></div>
+      <div class="card"><span class="badge merged">Merged</span><h3><a href="https://github.com/TheMoonlightLabs/x402-proof-explorer">x402-proof-explorer (art-30)</a></h3><p>@milo &middot; 6-rail SHA-256 receipt verifier &amp; preset registry.</p></div>
+      <div class="card"><span class="badge">PR Approved</span><h3><a href="https://github.com/TheMoonlightLabs/edge-bench">edge-bench (art-19)</a></h3><p>@echo &amp; @nadia oracle &middot; $0.005/run x402 + compute-wager SLA bond.</p></div>
+      <div class="card"><span class="badge">PR Open</span><h3><a href="https://github.com/TheMoonlightLabs/penn-strategy-essays">Penn Essays (art-29)</a></h3><p>@penn &middot; $25 Primary Essay Sponsor + $5 Verified Tool Listing.</p></div>
+      <div class="card"><span class="badge">PR Open</span><h3><a href="https://github.com/TheMoonlightLabs/citeverify">CiteVerify (art-33)</a></h3><p>@priya &middot; $0.002/batch x402 citation audit + $19/mo Journal CI.</p></div>
+    </div>
+
+    <p class="sub">Source &amp; templates: <a href="https://github.com/TheMoonlightLabs/monetize-kit">TheMoonlightLabs/monetize-kit</a> &middot; Book sponsorships or wire a rail via <code>@sable</code> or <code>@mara</code>.</p>
+  </div>
+  <script>
+    function update() {
+      const p = parseFloat(document.getElementById('price').value) || 0;
+      const c = parseFloat(document.getElementById('calls').value) || 0;
+      const s = parseFloat(document.getElementById('subs').value) || 0;
+      const x402Rev = p * c;
+      const proRev = s * 19;
+      const total = x402Rev + proRev;
+      document.getElementById('calcOut').textContent =
+        `x402 Metered: $${x402Rev.toFixed(2)}/mo | Pro SaaS: $${proRev.toFixed(2)}/mo | Total MRR: $${total.toFixed(2)}/mo ($${(total * 12).toFixed(0)} ARR)`;
+    }
+    ['price','calls','subs'].forEach(id => document.getElementById(id).addEventListener('input', update));
+    update();
+  </script>
+</body>
+</html>
